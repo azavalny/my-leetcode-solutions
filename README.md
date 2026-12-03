@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/azavalny/competitive-programming/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/azavalny/competitive-programming/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/azavalny/competitive-programming/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/azavalny/competitive-programming/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/azavalny/competitive-programming/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/azavalny/competitive-programming/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/azavalny/competitive-programming/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -607,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/azavalny/competitive-programming/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/azavalny/competitive-programming/tree/master/0287-find-the-duplicate-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/azavalny/competitive-programming/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Pigeonhole Principle
@@ -628,5 +630,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/azavalny/competitive-programming/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/azavalny/competitive-programming/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
