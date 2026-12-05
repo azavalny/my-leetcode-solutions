@@ -507,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/azavalny/competitive-programming/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/azavalny/competitive-programming/tree/master/0207-course-schedule) |
 | [0341-flatten-nested-list-iterator](https://github.com/azavalny/competitive-programming/tree/master/0341-flatten-nested-list-iterator) |
+| [0543-diameter-of-binary-tree](https://github.com/azavalny/competitive-programming/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/azavalny/competitive-programming/tree/master/0733-flood-fill) |
 | [1267-count-servers-that-communicate](https://github.com/azavalny/competitive-programming/tree/master/1267-count-servers-that-communicate) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/azavalny/competitive-programming/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
@@ -570,6 +571,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/azavalny/competitive-programming/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0341-flatten-nested-list-iterator](https://github.com/azavalny/competitive-programming/tree/master/0341-flatten-nested-list-iterator) |
+| [0543-diameter-of-binary-tree](https://github.com/azavalny/competitive-programming/tree/master/0543-diameter-of-binary-tree) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/azavalny/competitive-programming/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/azavalny/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Iterator
@@ -597,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/azavalny/competitive-programming/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/azavalny/competitive-programming/tree/master/0543-diameter-of-binary-tree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/azavalny/competitive-programming/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Flow Network
 |  |
@@ -605,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## DP on Trees
 |  |
 | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/azavalny/competitive-programming/tree/master/0543-diameter-of-binary-tree) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/azavalny/competitive-programming/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 ## Bit Manipulation
 |  |
