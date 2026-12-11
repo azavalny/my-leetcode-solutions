@@ -641,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/azavalny/competitive-programming/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/azavalny/competitive-programming/tree/master/0040-combination-sum-ii) |
+| [0077-combinations](https://github.com/azavalny/competitive-programming/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/azavalny/competitive-programming/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/azavalny/competitive-programming/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
