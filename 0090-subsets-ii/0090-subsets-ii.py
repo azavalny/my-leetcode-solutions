@@ -4,7 +4,7 @@ class Solution:
         res = []
 
         def dfs(start, path):
-            res.append(path[:])
+            res.append(path.copy())
             for i in range(start, len(nums)):
                 if i > start and nums[i] == nums[i - 1]:
                     continue
